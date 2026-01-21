@@ -1,0 +1,7 @@
+{
+  "name": "999 Swine",
+  "description": "An emergency dispatch system for the porcine world. Dial any number from 0-9 to connect with specialized swine responders, from Officer Oink to Dr. Ham, in a real-time voice-enabled experience.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
